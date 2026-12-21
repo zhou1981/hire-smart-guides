@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhou1981.github.io/hire-smart-guides/sitemap.xml
